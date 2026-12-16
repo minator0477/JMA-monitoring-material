@@ -47,6 +47,14 @@
     "title": "令和８年台風第６号及び第８号の確定値を掲載",
     "url": "https://www.data.jma.go.jp/typhoon/news/20260929.pdf"
   },
+  "https://www.jma.go.jp/jma/kishou/hyouka/manzokudo/manzokudo-index.html": {
+    "downloaded_at": "2026-12-16T09:10:01.495416+00:00",
+    "path": null,
+    "target_id": "press_release",
+    "target_name": "報道発表資料",
+    "title": "気象情報の利活用状況に関する調査の結果を公表しました",
+    "url": "https://www.jma.go.jp/jma/kishou/hyouka/manzokudo/manzokudo-index.html"
+  },
   "https://www.jma.go.jp/jma/kishou/info/event/R8/kengakuday.html": {
     "downloaded_at": "2026-08-05T12:34:00.271847+00:00",
     "path": null,
@@ -2526,6 +2534,22 @@
     "target_name": "報道発表資料",
     "title": "数値予報技術開発懇談会（第１回）の開催について",
     "url": "https://www.jma.go.jp/jma/press/2612/11a/kondan_20261211.html"
+  },
+  "https://www.jma.go.jp/jma/press/2612/16a/press_20261216.html": {
+    "downloaded_at": "2026-12-16T09:10:01.495426+00:00",
+    "path": null,
+    "target_id": "press_release",
+    "target_name": "報道発表資料",
+    "title": "新たな防災気象情報に関するアンケート調査等の結果について",
+    "url": "https://www.jma.go.jp/jma/press/2612/16a/press_20261216.html"
+  },
+  "https://www.jma.go.jp/jma/press/2612/16b/bunkakai44.html": {
+    "downloaded_at": "2026-12-16T09:10:01.495370+00:00",
+    "path": null,
+    "target_id": "press_release",
+    "target_name": "報道発表資料",
+    "title": "交通政策審議会第44回気象分科会の開催について",
+    "url": "https://www.jma.go.jp/jma/press/2612/16b/bunkakai44.html"
   },
   "https://www.mri-jma.go.jp/Topics/R08/080605/080605_press.html": {
     "downloaded_at": "2026-08-05T12:34:00.271922+00:00",
